@@ -1,9 +1,9 @@
-[submodule "sa"]
-        path = sa
-        url = https://github.com/amoncadap/Jenkinsfiles
-[submodule "sb"]
-        path = sb
-        url = https://github.com/amoncadap/Jenkinsfiles
-[submodule "sc"]
-        path = sc
-        url = https://github.com/amoncadap/Jenkinsfiles
+[submodule "sx"]
+	path = sx
+	url = https://github.com/amoncadap/Jenkinsfiles
+[submodule "sy"]
+	path = sy
+	url = https://github.com/amoncadap/Jenkinsfiles
+[submodule "sz"]
+	path = sz
+	url = https://github.com/amoncadap/Jenkinsfiles
