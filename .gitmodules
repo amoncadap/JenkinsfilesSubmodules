@@ -7,3 +7,6 @@
 [submodule "sz"]
 	path = sz
 	url = https://github.com/amoncadap/Jenkinsfiles
+[submodule "sa"]
+	path = sa
+	url = https://github.com/amoncadap/Jenkinsfiles
